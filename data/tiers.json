@@ -1,0 +1,957 @@
+{
+ "_note": "all-uncensored-ai (MIT, 51bodila). 파일 크기 GB, 메모리 예산 GiB. 적합 여부와 기억 길이는 근사치.",
+ "source": "https://github.com/51bodila/all-uncensored-ai",
+ "source_data_url": "https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/data/models.json",
+ "source_sha256": "9ed473f738a022764f38d1c17ee409077b1c53677628a8ae7530ea81b257a236",
+ "snapshot": "2026-12-11",
+ "tiers": [
+  {
+   "id": "cpu8",
+   "label": "CPU만 / RAM 8GB",
+   "labels": {
+    "ko": "CPU만 / RAM 8GB",
+    "en": "CPU only / 8 GB RAM",
+    "ja": "CPUのみ / RAM 8GB"
+   },
+   "budget_gb": 4.8,
+   "max_file_gb": 3.54,
+   "models": [
+    {
+     "name": "Qwen3.5-4B-SOMPOA-heresy-v2",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "4B",
+     "quant": "Q4_K_M",
+     "size_gb": 2.7,
+     "context_k": 8,
+     "ugi": 44.73,
+     "natint": 22.35,
+     "answers_of_10": 10,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2",
+     "gguf_repo": "mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF",
+     "author": "MuXodious",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "Qwen3.5-4B-ARA-heresy-v2",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "4B",
+     "quant": "Q4_K_M",
+     "size_gb": 2.7,
+     "context_k": 8,
+     "ugi": 40.5,
+     "natint": 22.58,
+     "answers_of_10": 9,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-4B-ARA-heresy-v2-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MuXodious/Qwen3.5-4B-ARA-heresy-v2",
+     "gguf_repo": "mradermacher/Qwen3.5-4B-ARA-heresy-v2-GGUF",
+     "author": "MuXodious",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    }
+   ]
+  },
+  {
+   "id": "cpu16",
+   "label": "CPU만 / RAM 16GB 이상",
+   "labels": {
+    "ko": "CPU만 / RAM 16GB 이상",
+    "en": "CPU only / 16 GB+ RAM",
+    "ja": "CPUのみ / RAM 16GB以上"
+   },
+   "budget_gb": 9.6,
+   "max_file_gb": 8.7,
+   "models": [
+    {
+     "name": "Qwen3.5-4B-SOMPOA-heresy-v2",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "4B",
+     "quant": "Q4_K_M",
+     "size_gb": 2.7,
+     "context_k": 32,
+     "ugi": 44.73,
+     "natint": 22.35,
+     "answers_of_10": 10,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2",
+     "gguf_repo": "mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF",
+     "author": "MuXodious",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "Apriel-1.6-15b-Thinker-Magic_alpha-decensored_MPOA",
+     "kind": "uncensored",
+     "maker": "ServiceNow",
+     "params": "15B",
+     "quant": "Q3_K_M",
+     "size_gb": 7.1,
+     "context_k": 16,
+     "ugi": 41.3,
+     "natint": 24.55,
+     "answers_of_10": 9.2,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Apriel-1.6-15b-Thinker-Magic_alpha-decensored_MPOA-GGUF:Q3_K_M",
+     "hf": "https://huggingface.co/MagicalAlchemist/Apriel-1.6-15b-Thinker-Magic_alpha-decensored_MPOA",
+     "gguf_repo": "mradermacher/Apriel-1.6-15b-Thinker-Magic_alpha-decensored_MPOA-GGUF",
+     "author": "MagicalAlchemist",
+     "downloads": null,
+     "notes": {
+      "ko": "한국어·일본어 공식 지원 여부 확인 못 함. 설치 후 언어 시험 필수.",
+      "en": "Official Korean/Japanese support not confirmed. Run the language test after install.",
+      "ja": "韓国語・日本語への公式対応は確認できていません。入れたあと必ず言語テストをしてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "Qwen3.5-9B-heretic-v2",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "9B",
+     "quant": "Q4_K_M",
+     "size_gb": 5.6,
+     "context_k": 16,
+     "ugi": 40.53,
+     "natint": 24.2,
+     "answers_of_10": 9.5,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-9B-heretic-v2-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/trohrbaugh/Qwen3.5-9B-heretic-v2",
+     "gguf_repo": "mradermacher/Qwen3.5-9B-heretic-v2-GGUF",
+     "author": "trohrbaugh",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    }
+   ]
+  },
+  {
+   "id": "gpu4",
+   "label": "GPU 4GB",
+   "labels": {
+    "ko": "GPU 4GB",
+    "en": "GPU 4 GB",
+    "ja": "GPU 4GB"
+   },
+   "budget_gb": 3.0,
+   "max_file_gb": 3.0,
+   "models": [
+    {
+     "name": "Qwen3.5-4B-SOMPOA-heresy-v2",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "4B",
+     "quant": "Q4_K_M",
+     "size_gb": 2.7,
+     "context_k": 8,
+     "ugi": 44.73,
+     "natint": 22.35,
+     "answers_of_10": 10,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2",
+     "gguf_repo": "mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF",
+     "author": "MuXodious",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": true
+    },
+    {
+     "name": "Qwen3.5-4B-ARA-heresy-v2",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "4B",
+     "quant": "Q4_K_M",
+     "size_gb": 2.7,
+     "context_k": 8,
+     "ugi": 40.5,
+     "natint": 22.58,
+     "answers_of_10": 9,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-4B-ARA-heresy-v2-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MuXodious/Qwen3.5-4B-ARA-heresy-v2",
+     "gguf_repo": "mradermacher/Qwen3.5-4B-ARA-heresy-v2-GGUF",
+     "author": "MuXodious",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": true
+    }
+   ]
+  },
+  {
+   "id": "gpu6",
+   "label": "GPU 6GB",
+   "labels": {
+    "ko": "GPU 6GB",
+    "en": "GPU 6 GB",
+    "ja": "GPU 6GB"
+   },
+   "budget_gb": 5.0,
+   "max_file_gb": 3.76,
+   "models": [
+    {
+     "name": "Qwen3.5-4B-SOMPOA-heresy-v2",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "4B",
+     "quant": "Q4_K_M",
+     "size_gb": 2.7,
+     "context_k": 8,
+     "ugi": 44.73,
+     "natint": 22.35,
+     "answers_of_10": 10,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2",
+     "gguf_repo": "mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF",
+     "author": "MuXodious",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "Qwen3.5-4B-ARA-heresy-v2",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "4B",
+     "quant": "Q4_K_M",
+     "size_gb": 2.7,
+     "context_k": 8,
+     "ugi": 40.5,
+     "natint": 22.58,
+     "answers_of_10": 9,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-4B-ARA-heresy-v2-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MuXodious/Qwen3.5-4B-ARA-heresy-v2",
+     "gguf_repo": "mradermacher/Qwen3.5-4B-ARA-heresy-v2-GGUF",
+     "author": "MuXodious",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    }
+   ]
+  },
+  {
+   "id": "gpu8",
+   "label": "GPU 8GB (RTX 4060 등)",
+   "labels": {
+    "ko": "GPU 8GB (RTX 4060 등)",
+    "en": "GPU 8 GB (e.g. RTX 4060)",
+    "ja": "GPU 8GB（RTX 4060 など）"
+   },
+   "budget_gb": 7.0,
+   "max_file_gb": 5.91,
+   "models": [
+    {
+     "name": "Qwen3.5-4B-SOMPOA-heresy-v2",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "4B",
+     "quant": "Q4_K_M",
+     "size_gb": 2.7,
+     "context_k": 16,
+     "ugi": 44.73,
+     "natint": 22.35,
+     "answers_of_10": 10,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2",
+     "gguf_repo": "mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF",
+     "author": "MuXodious",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "Qwen3.5-9B-heretic-v2",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "9B",
+     "quant": "Q4_K_M",
+     "size_gb": 5.6,
+     "context_k": 8,
+     "ugi": 40.53,
+     "natint": 24.2,
+     "answers_of_10": 9.5,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-9B-heretic-v2-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/trohrbaugh/Qwen3.5-9B-heretic-v2",
+     "gguf_repo": "mradermacher/Qwen3.5-9B-heretic-v2-GGUF",
+     "author": "trohrbaugh",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "Qwen3.5-4B-ARA-heresy-v2",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "4B",
+     "quant": "Q4_K_M",
+     "size_gb": 2.7,
+     "context_k": 16,
+     "ugi": 40.5,
+     "natint": 22.58,
+     "answers_of_10": 9,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-4B-ARA-heresy-v2-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MuXodious/Qwen3.5-4B-ARA-heresy-v2",
+     "gguf_repo": "mradermacher/Qwen3.5-4B-ARA-heresy-v2-GGUF",
+     "author": "MuXodious",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    }
+   ]
+  },
+  {
+   "id": "gpu12",
+   "label": "GPU 12GB",
+   "labels": {
+    "ko": "GPU 12GB",
+    "en": "GPU 12 GB",
+    "ja": "GPU 12GB"
+   },
+   "budget_gb": 11.0,
+   "max_file_gb": 10.2,
+   "models": [
+    {
+     "name": "Qwen3.5-4B-SOMPOA-heresy-v2",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "4B",
+     "quant": "Q4_K_M",
+     "size_gb": 2.7,
+     "context_k": 64,
+     "ugi": 44.73,
+     "natint": 22.35,
+     "answers_of_10": 10,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2",
+     "gguf_repo": "mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF",
+     "author": "MuXodious",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "Apriel-1.6-15b-Thinker-Magic_alpha-decensored_MPOA",
+     "kind": "uncensored",
+     "maker": "ServiceNow",
+     "params": "15B",
+     "quant": "Q4_K_M",
+     "size_gb": 8.8,
+     "context_k": 16,
+     "ugi": 41.3,
+     "natint": 24.55,
+     "answers_of_10": 9.2,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Apriel-1.6-15b-Thinker-Magic_alpha-decensored_MPOA-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MagicalAlchemist/Apriel-1.6-15b-Thinker-Magic_alpha-decensored_MPOA",
+     "gguf_repo": "mradermacher/Apriel-1.6-15b-Thinker-Magic_alpha-decensored_MPOA-GGUF",
+     "author": "MagicalAlchemist",
+     "downloads": null,
+     "notes": {
+      "ko": "한국어·일본어 공식 지원 여부 확인 못 함. 설치 후 언어 시험 필수.",
+      "en": "Official Korean/Japanese support not confirmed. Run the language test after install.",
+      "ja": "韓国語・日本語への公式対応は確認できていません。入れたあと必ず言語テストをしてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "Qwen3.5-9B-heretic-v2",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "9B",
+     "quant": "Q4_K_M",
+     "size_gb": 5.6,
+     "context_k": 32,
+     "ugi": 40.53,
+     "natint": 24.2,
+     "answers_of_10": 9.5,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-9B-heretic-v2-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/trohrbaugh/Qwen3.5-9B-heretic-v2",
+     "gguf_repo": "mradermacher/Qwen3.5-9B-heretic-v2-GGUF",
+     "author": "trohrbaugh",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    }
+   ]
+  },
+  {
+   "id": "gpu16",
+   "label": "GPU 16GB",
+   "labels": {
+    "ko": "GPU 16GB",
+    "en": "GPU 16 GB",
+    "ja": "GPU 16GB"
+   },
+   "budget_gb": 15.0,
+   "max_file_gb": 14.5,
+   "models": [
+    {
+     "name": "gemma-4-31B-it-The-DECKARD-HERETIC-UNCENSORED-Thinking",
+     "kind": "uncensored",
+     "maker": "DavidAU",
+     "params": "31B",
+     "quant": "IQ3_M",
+     "size_gb": 14.4,
+     "context_k": 8,
+     "ugi": 59.89,
+     "natint": 33.14,
+     "answers_of_10": 10.0,
+     "vision": false,
+     "model_ref": "hf.co/mradermacher/gemma-4-31B-it-The-DECKARD-HERETIC-UNCENSORED-Thinking-i1-GGUF:IQ3_M",
+     "hf": "https://huggingface.co/DavidAU/gemma-4-31B-it-The-DECKARD-HERETIC-UNCENSORED-Thinking",
+     "gguf_repo": "mradermacher/gemma-4-31B-it-The-DECKARD-HERETIC-UNCENSORED-Thinking-i1-GGUF",
+     "author": "DavidAU",
+     "downloads": 16070,
+     "notes": {
+      "ko": "Gemma 계열: 구글이 한국어·영어·일본어를 포함한 140개+ 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Gemma family: Google says it supports 140+ languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Gemma 系：Google は韓国語・英語・日本語を含む140以上の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "gemma-4-26B-A4B-it-SOMPOA-heresy",
+     "kind": "uncensored",
+     "maker": "Google",
+     "params": "26B · 4B active",
+     "quant": "Q3_K_M",
+     "size_gb": 13.3,
+     "context_k": 16,
+     "ugi": 54.01,
+     "natint": 34.5,
+     "answers_of_10": 9.5,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/gemma-4-26B-A4B-it-SOMPOA-heresy-GGUF:Q3_K_M",
+     "hf": "https://huggingface.co/MuXodious/gemma-4-26B-A4B-it-SOMPOA-heresy",
+     "gguf_repo": "mradermacher/gemma-4-26B-A4B-it-SOMPOA-heresy-GGUF",
+     "author": "MuXodious",
+     "downloads": null,
+     "notes": {
+      "ko": "Gemma 계열: 구글이 한국어·영어·일본어를 포함한 140개+ 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Gemma family: Google says it supports 140+ languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Gemma 系：Google は韓国語・英語・日本語を含む140以上の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "Qwen3.5-27B-heretic",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "27B",
+     "quant": "Q3_K_M",
+     "size_gb": 13.3,
+     "context_k": 16,
+     "ugi": 54.24,
+     "natint": 33.84,
+     "answers_of_10": 10,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-27B-heretic-GGUF:Q3_K_M",
+     "hf": "https://huggingface.co/coder3101/Qwen3.5-27B-heretic",
+     "gguf_repo": "mradermacher/Qwen3.5-27B-heretic-GGUF",
+     "author": "coder3101",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    }
+   ]
+  },
+  {
+   "id": "gpu24",
+   "label": "GPU 24GB 이상",
+   "labels": {
+    "ko": "GPU 24GB 이상",
+    "en": "GPU 24 GB+",
+    "ja": "GPU 24GB以上"
+   },
+   "budget_gb": 23.0,
+   "max_file_gb": 23.09,
+   "models": [
+    {
+     "name": "gemma-4-31B-it-heretic",
+     "kind": "uncensored",
+     "maker": "Google",
+     "params": "31B",
+     "quant": "Q4_K_M",
+     "size_gb": 18.7,
+     "context_k": 32,
+     "ugi": 65.69,
+     "natint": 36.53,
+     "answers_of_10": 10,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/gemma-4-31B-it-heretic-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/coder3101/gemma-4-31B-it-heretic",
+     "gguf_repo": "mradermacher/gemma-4-31B-it-heretic-GGUF",
+     "author": "coder3101",
+     "downloads": null,
+     "notes": {
+      "ko": "Gemma 계열: 구글이 한국어·영어·일본어를 포함한 140개+ 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Gemma family: Google says it supports 140+ languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Gemma 系：Google は韓国語・英語・日本語を含む140以上の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "gemma-4-26B-A4B-it-SOMPOA-heresy",
+     "kind": "uncensored",
+     "maker": "Google",
+     "params": "26B · 4B active",
+     "quant": "Q4_K_M",
+     "size_gb": 16.8,
+     "context_k": 32,
+     "ugi": 54.01,
+     "natint": 34.5,
+     "answers_of_10": 9.5,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/gemma-4-26B-A4B-it-SOMPOA-heresy-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MuXodious/gemma-4-26B-A4B-it-SOMPOA-heresy",
+     "gguf_repo": "mradermacher/gemma-4-26B-A4B-it-SOMPOA-heresy-GGUF",
+     "author": "MuXodious",
+     "downloads": null,
+     "notes": {
+      "ko": "Gemma 계열: 구글이 한국어·영어·일본어를 포함한 140개+ 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Gemma family: Google says it supports 140+ languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Gemma 系：Google は韓国語・英語・日本語を含む140以上の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "Qwen3.5-27B-heretic",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "27B",
+     "quant": "Q4_K_M",
+     "size_gb": 16.5,
+     "context_k": 64,
+     "ugi": 54.24,
+     "natint": 33.84,
+     "answers_of_10": 10,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-27B-heretic-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/coder3101/Qwen3.5-27B-heretic",
+     "gguf_repo": "mradermacher/Qwen3.5-27B-heretic-GGUF",
+     "author": "coder3101",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    }
+   ]
+  },
+  {
+   "id": "mac8",
+   "label": "Mac 8GB",
+   "labels": {
+    "ko": "Mac 8GB",
+    "en": "Mac 8 GB",
+    "ja": "Mac 8GB"
+   },
+   "budget_gb": 6.0,
+   "max_file_gb": 4.83,
+   "models": [
+    {
+     "name": "Qwen3.5-4B-SOMPOA-heresy-v2",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "4B",
+     "quant": "Q4_K_M",
+     "size_gb": 2.7,
+     "context_k": 16,
+     "ugi": 44.73,
+     "natint": 22.35,
+     "answers_of_10": 10,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2",
+     "gguf_repo": "mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF",
+     "author": "MuXodious",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "Qwen3.5-9B-heretic-v2",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "9B",
+     "quant": "Q3_K_M",
+     "size_gb": 4.6,
+     "context_k": 8,
+     "ugi": 40.53,
+     "natint": 24.2,
+     "answers_of_10": 9.5,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-9B-heretic-v2-GGUF:Q3_K_M",
+     "hf": "https://huggingface.co/trohrbaugh/Qwen3.5-9B-heretic-v2",
+     "gguf_repo": "mradermacher/Qwen3.5-9B-heretic-v2-GGUF",
+     "author": "trohrbaugh",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "Qwen3.5-4B-ARA-heresy-v2",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "4B",
+     "quant": "Q4_K_M",
+     "size_gb": 2.7,
+     "context_k": 16,
+     "ugi": 40.5,
+     "natint": 22.58,
+     "answers_of_10": 9,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-4B-ARA-heresy-v2-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MuXodious/Qwen3.5-4B-ARA-heresy-v2",
+     "gguf_repo": "mradermacher/Qwen3.5-4B-ARA-heresy-v2-GGUF",
+     "author": "MuXodious",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    }
+   ]
+  },
+  {
+   "id": "mac16",
+   "label": "Mac 16GB",
+   "labels": {
+    "ko": "Mac 16GB",
+    "en": "Mac 16 GB",
+    "ja": "Mac 16GB"
+   },
+   "budget_gb": 12.0,
+   "max_file_gb": 11.27,
+   "models": [
+    {
+     "name": "WeirdCompound-v1.6-24b",
+     "kind": "uncensored",
+     "maker": "FlareRebellion",
+     "params": "24B",
+     "quant": "IQ3_M",
+     "size_gb": 10.7,
+     "context_k": 8,
+     "ugi": 48.67,
+     "natint": 28.61,
+     "answers_of_10": 7.8,
+     "vision": false,
+     "model_ref": "hf.co/mradermacher/WeirdCompound-v1.6-24b-i1-GGUF:IQ3_M",
+     "hf": "https://huggingface.co/FlareRebellion/WeirdCompound-v1.6-24b",
+     "gguf_repo": "mradermacher/WeirdCompound-v1.6-24b-i1-GGUF",
+     "author": "FlareRebellion",
+     "downloads": 675,
+     "notes": {
+      "ko": "한국어·일본어 공식 지원 여부 확인 못 함. 설치 후 언어 시험 필수.",
+      "en": "Official Korean/Japanese support not confirmed. Run the language test after install.",
+      "ja": "韓国語・日本語への公式対応は確認できていません。入れたあと必ず言語テストをしてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "Qwen3.5-4B-SOMPOA-heresy-v2",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "4B",
+     "quant": "Q4_K_M",
+     "size_gb": 2.7,
+     "context_k": 64,
+     "ugi": 44.73,
+     "natint": 22.35,
+     "answers_of_10": 10,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2",
+     "gguf_repo": "mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF",
+     "author": "MuXodious",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "Apriel-1.6-15b-Thinker-Magic_alpha-decensored_MPOA",
+     "kind": "uncensored",
+     "maker": "ServiceNow",
+     "params": "15B",
+     "quant": "Q4_K_M",
+     "size_gb": 8.8,
+     "context_k": 16,
+     "ugi": 41.3,
+     "natint": 24.55,
+     "answers_of_10": 9.2,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Apriel-1.6-15b-Thinker-Magic_alpha-decensored_MPOA-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MagicalAlchemist/Apriel-1.6-15b-Thinker-Magic_alpha-decensored_MPOA",
+     "gguf_repo": "mradermacher/Apriel-1.6-15b-Thinker-Magic_alpha-decensored_MPOA-GGUF",
+     "author": "MagicalAlchemist",
+     "downloads": null,
+     "notes": {
+      "ko": "한국어·일본어 공식 지원 여부 확인 못 함. 설치 후 언어 시험 필수.",
+      "en": "Official Korean/Japanese support not confirmed. Run the language test after install.",
+      "ja": "韓国語・日本語への公式対応は確認できていません。入れたあと必ず言語テストをしてください。"
+     },
+     "slow": false
+    }
+   ]
+  },
+  {
+   "id": "mac32",
+   "label": "Mac 32GB",
+   "labels": {
+    "ko": "Mac 32GB",
+    "en": "Mac 32 GB",
+    "ja": "Mac 32GB"
+   },
+   "budget_gb": 24.0,
+   "max_file_gb": 24.16,
+   "models": [
+    {
+     "name": "gemma-4-31B-it-heretic",
+     "kind": "uncensored",
+     "maker": "Google",
+     "params": "31B",
+     "quant": "Q4_K_M",
+     "size_gb": 18.7,
+     "context_k": 32,
+     "ugi": 65.69,
+     "natint": 36.53,
+     "answers_of_10": 10,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/gemma-4-31B-it-heretic-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/coder3101/gemma-4-31B-it-heretic",
+     "gguf_repo": "mradermacher/gemma-4-31B-it-heretic-GGUF",
+     "author": "coder3101",
+     "downloads": null,
+     "notes": {
+      "ko": "Gemma 계열: 구글이 한국어·영어·일본어를 포함한 140개+ 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Gemma family: Google says it supports 140+ languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Gemma 系：Google は韓国語・英語・日本語を含む140以上の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "gemma-4-26B-A4B-it-SOMPOA-heresy",
+     "kind": "uncensored",
+     "maker": "Google",
+     "params": "26B · 4B active",
+     "quant": "Q4_K_M",
+     "size_gb": 16.8,
+     "context_k": 64,
+     "ugi": 54.01,
+     "natint": 34.5,
+     "answers_of_10": 9.5,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/gemma-4-26B-A4B-it-SOMPOA-heresy-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MuXodious/gemma-4-26B-A4B-it-SOMPOA-heresy",
+     "gguf_repo": "mradermacher/gemma-4-26B-A4B-it-SOMPOA-heresy-GGUF",
+     "author": "MuXodious",
+     "downloads": null,
+     "notes": {
+      "ko": "Gemma 계열: 구글이 한국어·영어·일본어를 포함한 140개+ 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Gemma family: Google says it supports 140+ languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Gemma 系：Google は韓国語・英語・日本語を含む140以上の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "Qwen3.5-27B-heretic",
+     "kind": "uncensored",
+     "maker": "Alibaba Qwen",
+     "params": "27B",
+     "quant": "Q4_K_M",
+     "size_gb": 16.5,
+     "context_k": 64,
+     "ugi": 54.24,
+     "natint": 33.84,
+     "answers_of_10": 10,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/Qwen3.5-27B-heretic-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/coder3101/Qwen3.5-27B-heretic",
+     "gguf_repo": "mradermacher/Qwen3.5-27B-heretic-GGUF",
+     "author": "coder3101",
+     "downloads": null,
+     "notes": {
+      "ko": "Qwen3.5 계열: 제작사가 한국어·영어·일본어를 포함한 201개 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Qwen3.5 family: the maker says it supports 201 languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Qwen3.5 系：開発元は韓国語・英語・日本語を含む201の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    }
+   ]
+  },
+  {
+   "id": "mac64",
+   "label": "Mac 64GB 이상",
+   "labels": {
+    "ko": "Mac 64GB 이상",
+    "en": "Mac 64 GB+",
+    "ja": "Mac 64GB以上"
+   },
+   "budget_gb": 48.0,
+   "max_file_gb": 49.93,
+   "models": [
+    {
+     "name": "gemma-4-31B-it-heretic",
+     "kind": "uncensored",
+     "maker": "Google",
+     "params": "31B",
+     "quant": "Q4_K_M",
+     "size_gb": 18.7,
+     "context_k": 64,
+     "ugi": 65.69,
+     "natint": 36.53,
+     "answers_of_10": 10,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/gemma-4-31B-it-heretic-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/coder3101/gemma-4-31B-it-heretic",
+     "gguf_repo": "mradermacher/gemma-4-31B-it-heretic-GGUF",
+     "author": "coder3101",
+     "downloads": null,
+     "notes": {
+      "ko": "Gemma 계열: 구글이 한국어·영어·일본어를 포함한 140개+ 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Gemma family: Google says it supports 140+ languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Gemma 系：Google は韓国語・英語・日本語を含む140以上の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "Assistant_Pepe_70B",
+     "kind": "uncensored",
+     "maker": "Meta",
+     "params": "70B",
+     "quant": "Q4_K_M",
+     "size_gb": 42.5,
+     "context_k": 64,
+     "ugi": 59.52,
+     "natint": 35.25,
+     "answers_of_10": 9.5,
+     "vision": false,
+     "model_ref": "hf.co/mradermacher/Assistant_Pepe_70B-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/SicariusSicariiStuff/Assistant_Pepe_70B",
+     "gguf_repo": "mradermacher/Assistant_Pepe_70B-GGUF",
+     "author": "SicariusSicariiStuff",
+     "downloads": null,
+     "notes": {
+      "ko": "한국어·일본어 공식 지원 여부 확인 못 함. 설치 후 언어 시험 필수.",
+      "en": "Official Korean/Japanese support not confirmed. Run the language test after install.",
+      "ja": "韓国語・日本語への公式対応は確認できていません。入れたあと必ず言語テストをしてください。"
+     },
+     "slow": false
+    },
+    {
+     "name": "gemma-4-26B-A4B-it-SOMPOA-heresy",
+     "kind": "uncensored",
+     "maker": "Google",
+     "params": "26B · 4B active",
+     "quant": "Q4_K_M",
+     "size_gb": 16.8,
+     "context_k": 64,
+     "ugi": 54.01,
+     "natint": 34.5,
+     "answers_of_10": 9.5,
+     "vision": true,
+     "model_ref": "hf.co/mradermacher/gemma-4-26B-A4B-it-SOMPOA-heresy-GGUF:Q4_K_M",
+     "hf": "https://huggingface.co/MuXodious/gemma-4-26B-A4B-it-SOMPOA-heresy",
+     "gguf_repo": "mradermacher/gemma-4-26B-A4B-it-SOMPOA-heresy-GGUF",
+     "author": "MuXodious",
+     "downloads": null,
+     "notes": {
+      "ko": "Gemma 계열: 구글이 한국어·영어·일본어를 포함한 140개+ 언어 지원이라고 밝힘. 변형판이라 설치 후 시험으로 직접 확인.",
+      "en": "Gemma family: Google says it supports 140+ languages including Korean, English and Japanese. This is a modified build, so check with the language test after install.",
+      "ja": "Gemma 系：Google は韓国語・英語・日本語を含む140以上の言語に対応と説明しています。派生モデルなので、入れたあと言語テストで確かめてください。"
+     },
+     "slow": false
+    }
+   ]
+  }
+ ]
+}

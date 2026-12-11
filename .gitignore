@@ -1,0 +1,11 @@
+# Local review and runtime files
+/임시/
+/_work/
+/_reports/
+/graphify-out/
+AGENTS.md
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
